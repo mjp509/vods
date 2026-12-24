@@ -31,7 +31,7 @@ MUSIC = "♪ Music is removed from VODs for copyright reasons&nbsp;♪"
 FOOT_NOTE = {"index.html": MUSIC, "game.html": MUSIC,
              "chess-stats.html": 'Stats from <a href="https://www.chess.com" target="_blank" rel="noopener">chess.com</a>, updated every 2 hours',
              "osrs.html": 'Stats from <a href="https://templeosrs.com" target="_blank" rel="noopener">TempleOSRS</a>, updated every 2 hours'}
-FOOT = ('<a class="oss" href="https://github.com/mjp509/mjp509/tree/main/vods" target="_blank" rel="noopener" title="The source code for this site on GitHub">'
+FOOT = ('<a class="oss" href="https://github.com/mjp509/vods" target="_blank" rel="noopener" title="The source code for this site on GitHub">'
         '<span class="oss-f" aria-hidden="true">💐</span><span class="oss-t">take it, use it, just make it your own</span>'
         '<span class="oss-f oss-f2" aria-hidden="true">💐</span></a><br>{note}'
         '<a href="https://twitch.tv/itsmotch" target="_blank" rel="noopener">Follow on Twitch</a> · <a href="privacy.html">Privacy</a><br>'
