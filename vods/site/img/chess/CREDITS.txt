@@ -1,0 +1,2 @@
+Chess pieces: staunty set by sadsnake1, CC BY-NC-SA 4.0.
+https://github.com/lichess-org/lila/tree/master/public/piece/staunty
